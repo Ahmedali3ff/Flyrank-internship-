@@ -217,7 +217,7 @@ def fig_top_signals(coefs):
          "Top 10 of 28 features by absolute coefficient \u00b7 "
          "Source: work/results/logistic_coefficients.json")
     fig.subplots_adjust(left=0.235, right=0.96, top=0.80, bottom=0.15)
-    fig.savefig(FIGURES / "top-signals.png", dpi=200)
+    fig.savefig(FIGURES / "model-signals.png", dpi=200)
     plt.close(fig)
 
 
