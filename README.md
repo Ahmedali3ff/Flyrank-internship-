@@ -75,7 +75,7 @@ reason this is framed as review prioritisation and not as a detection or alertin
 
 ## What the model leans on
 
-![Top standardised coefficients](work/figures/top-signals.png)
+![Top standardised coefficients](work/figures/model-signals.png)
 
 Recent versus previous 30-day impressions dominate the standardised coefficients: a drop in
 `impressions_last_30d` relative to `impressions_prev_30d` is the strongest pattern the model finds.
