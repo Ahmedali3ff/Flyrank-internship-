@@ -1,0 +1,78 @@
+{
+  "source": "work/scripts/reproduce_capstone.py",
+  "seed": 42,
+  "dataset": {
+    "observations": 30000,
+    "source_columns": 44,
+    "clients": 32,
+    "declining": 16262,
+    "declining_rate": 0.5421
+  },
+  "grouped_split": {
+    "strategy": "GroupShuffleSplit by client_id",
+    "test_size": 0.2,
+    "train_observations": 23837,
+    "test_observations": 6163,
+    "train_clients": 25,
+    "test_clients": 7,
+    "client_overlap": 0,
+    "test_declining": 3149,
+    "test_not_declining": 3014
+  },
+  "grouped": {
+    "roc_auc": 0.8497,
+    "accuracy": 0.7558,
+    "precision": 0.8069,
+    "recall": 0.6862,
+    "f1": 0.7417
+  },
+  "baseline": {
+    "roc_auc": 0.5,
+    "accuracy": 0.511,
+    "precision": 0.511,
+    "recall": 1.0,
+    "f1": 0.6763
+  },
+  "random_split": {
+    "roc_auc": 0.9129,
+    "accuracy": 0.8203,
+    "precision": 0.8429,
+    "recall": 0.8216,
+    "f1": 0.8321
+  },
+  "confusion_matrix": {
+    "tn": 2497,
+    "fp": 517,
+    "fn": 988,
+    "tp": 2161
+  },
+  "recorded_in_notebook": {
+    "grouped": {
+      "roc_auc": 0.8497,
+      "accuracy": 0.7561,
+      "precision": 0.8071,
+      "recall": 0.6869,
+      "f1": 0.7422
+    },
+    "baseline": {
+      "roc_auc": 0.5,
+      "accuracy": 0.5109,
+      "precision": 0.5109,
+      "recall": 1.0,
+      "f1": 0.6763
+    },
+    "random_split": {
+      "roc_auc": 0.9124,
+      "accuracy": 0.8218,
+      "precision": 0.8429,
+      "recall": 0.825,
+      "f1": 0.8339
+    },
+    "confusion_matrix": {
+      "tn": 2497,
+      "fp": 517,
+      "fn": 986,
+      "tp": 2163
+    }
+  }
+}
