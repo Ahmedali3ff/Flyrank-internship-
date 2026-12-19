@@ -197,9 +197,17 @@ def fig_top_signals(coefs):
     ax.set_xlim(-90, 90)
     ax.axvline(0, color=MUTED, linewidth=1)
     for y, value in enumerate(values):
-        ax.annotate(f"{value:+.2f}", xy=(value, y), xytext=(7 if value > 0 else -7, 0),
-                    textcoords="offset points", va="center",
-                    ha="left" if value > 0 else "right", fontsize=9.5, color=INK)
+        if abs(value) > 10:
+            # The two dominant bars run to the axis edge; label them just inside
+            # the zero line so they never crowd the tick labels.
+            ax.annotate(f"{value:+.2f}", xy=(0, y), xytext=(8 if value > 0 else -8, 0),
+                        textcoords="offset points", va="center",
+                        ha="left" if value > 0 else "right", fontsize=9.5,
+                        color="white", fontweight="bold")
+        else:
+            ax.annotate(f"{value:+.2f}", xy=(value, y), xytext=(7 if value > 0 else -7, 0),
+                        textcoords="offset points", va="center",
+                        ha="left" if value > 0 else "right", fontsize=9.5, color=INK)
 
     ax.set_xlabel("Standardised logistic-regression coefficient (symmetric log scale)")
     ax.xaxis.grid(True, color=GRID, linewidth=0.9)
