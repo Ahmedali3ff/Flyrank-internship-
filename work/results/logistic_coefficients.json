@@ -1,0 +1,142 @@
+[
+  {
+    "feature": "impressions_last_30d",
+    "coefficient": -35.2993,
+    "abs_coefficient": 35.2993
+  },
+  {
+    "feature": "impressions_prev_30d",
+    "coefficient": 29.2869,
+    "abs_coefficient": 29.2869
+  },
+  {
+    "feature": "impressions_90d",
+    "coefficient": 1.501,
+    "abs_coefficient": 1.501
+  },
+  {
+    "feature": "clicks_last_30d",
+    "coefficient": -0.8779,
+    "abs_coefficient": 0.8779
+  },
+  {
+    "feature": "clicks_prev_30d",
+    "coefficient": 0.8007,
+    "abs_coefficient": 0.8007
+  },
+  {
+    "feature": "sessions_last_30d",
+    "coefficient": -0.7953,
+    "abs_coefficient": 0.7953
+  },
+  {
+    "feature": "sessions_90d",
+    "coefficient": 0.7327,
+    "abs_coefficient": 0.7327
+  },
+  {
+    "feature": "pageviews_90d",
+    "coefficient": 0.7197,
+    "abs_coefficient": 0.7197
+  },
+  {
+    "feature": "users_90d",
+    "coefficient": -0.6913,
+    "abs_coefficient": 0.6913
+  },
+  {
+    "feature": "days_with_impressions",
+    "coefficient": 0.5453,
+    "abs_coefficient": 0.5453
+  },
+  {
+    "feature": "days_with_sessions",
+    "coefficient": -0.421,
+    "abs_coefficient": 0.421
+  },
+  {
+    "feature": "content_age_days",
+    "coefficient": -0.3399,
+    "abs_coefficient": 0.3399
+  },
+  {
+    "feature": "scroll_events_90d",
+    "coefficient": -0.307,
+    "abs_coefficient": 0.307
+  },
+  {
+    "feature": "clicks_90d",
+    "coefficient": 0.2399,
+    "abs_coefficient": 0.2399
+  },
+  {
+    "feature": "word_count",
+    "coefficient": 0.1832,
+    "abs_coefficient": 0.1832
+  },
+  {
+    "feature": "sessions_prev_30d",
+    "coefficient": 0.1794,
+    "abs_coefficient": 0.1794
+  },
+  {
+    "feature": "days_since_last_update",
+    "coefficient": 0.1478,
+    "abs_coefficient": 0.1478
+  },
+  {
+    "feature": "char_count",
+    "coefficient": -0.1323,
+    "abs_coefficient": 0.1323
+  },
+  {
+    "feature": "avg_position",
+    "coefficient": -0.0827,
+    "abs_coefficient": 0.0827
+  },
+  {
+    "feature": "ctr",
+    "coefficient": -0.074,
+    "abs_coefficient": 0.074
+  },
+  {
+    "feature": "scroll_rate",
+    "coefficient": 0.0601,
+    "abs_coefficient": 0.0601
+  },
+  {
+    "feature": "engaged_sessions_90d",
+    "coefficient": 0.0553,
+    "abs_coefficient": 0.0553
+  },
+  {
+    "feature": "engagement_rate",
+    "coefficient": -0.0457,
+    "abs_coefficient": 0.0457
+  },
+  {
+    "feature": "ai_sessions_90d",
+    "coefficient": -0.0406,
+    "abs_coefficient": 0.0406
+  },
+  {
+    "feature": "ai_traffic_pct",
+    "coefficient": 0.0282,
+    "abs_coefficient": 0.0282
+  },
+  {
+    "feature": "competition",
+    "coefficient": 0.0232,
+    "abs_coefficient": 0.0232
+  },
+  {
+    "feature": "cpc",
+    "coefficient": 0.0142,
+    "abs_coefficient": 0.0142
+  },
+  {
+    "feature": "search_volume",
+    "coefficient": 0.0098,
+    "abs_coefficient": 0.0098
+  }
+]
